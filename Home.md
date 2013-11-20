@@ -3,8 +3,9 @@ Welcome to the RailsGirlsApp wiki!
 ## Stuff we want to talk about
 Here goes topics that we think we should talk about in the future. Add your names if you wanna hear/talk about it.
 
-- testing (Tobi, Kasia, Til)
+- testing (Tobi, Kasia, Til, Lisa)
 - different databases (cassandra, PostgreSQL...) (Kasia, Tam, Til)
 - the command line (Tam, Til)
 - SQL (Tam, Til)
-- Online privacy through cryptography - (https, email encryption) (Til)
+- Online privacy through cryptography - (https, email encryption) (Til, Lisa)
+- Unix Filesystem (Lisa)
