@@ -5,3 +5,5 @@ Here goes topics that we think we should talk about in the future. Add your name
 
 - testing (Tobi, Kasia)
 - different databases (cassandra, PostgreSQL...) (Kasia, Tam)
+- the command line (Tam)
+- SQL (Tam)
