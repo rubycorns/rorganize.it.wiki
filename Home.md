@@ -9,3 +9,4 @@ Here goes topics that we think we should talk about in the future. Add your name
 - SQL (Tam, Til)
 - Online privacy through cryptography - (https, email encryption) (Til, Lisa)
 - Unix Filesystem (Lisa)
+- Refactoring/debugging (recommendation for tools & good workflows) (Kasia)
