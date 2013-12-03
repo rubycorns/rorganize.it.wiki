@@ -10,3 +10,4 @@ Here goes topics that we think we should talk about in the future. Add your name
 - Online privacy through cryptography - (https, email encryption) (Til, Lisa)
 - Unix Filesystem (Lisa)
 - Refactoring/debugging (recommendation for tools & good workflows) (Kasia)
+- APIs (what is an endpoint, API call, how does it work?) (Katja)
