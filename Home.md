@@ -11,3 +11,4 @@ Here goes topics that we think we should talk about in the future. Add your name
 - Unix Filesystem (Lisa)
 - Refactoring/debugging (recommendation for tools & good workflows) (Kasia)
 - APIs (what is an endpoint, API call, how does it work?) (Katja)
+- HTTP - what is it, why and how do we use it? Examples with a rails app (Til)
