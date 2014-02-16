@@ -13,3 +13,4 @@ Here goes topics that we think we should talk about in the future. Add your name
 - APIs (what is an endpoint, API call, how does it work?) (Katja, Tam)
 - HTTP - what is it, why and how do we use it? Examples with a rails app (Til, Tam)
 - curl!!! (Tam)
+- Bits and Bytes, demystified. What are they, what is useful to know about them? (Til)
