@@ -14,6 +14,6 @@ Here goes topics that we think we should talk about in the future. Add your name
 - HTTP - what is it, why and how do we use it? Examples with a rails app (Til, Tam)
 - curl!!! (Tam)
 - Bits and Bytes, demystified. What are they, what is useful to know about them? (Til, Tam)
-- sorting algorithms such as selection sort, insertion sort, bubble sort etc... (Tam)
+- sorting algorithms such as selection sort, insertion sort, bubble sort etc... (Tam, Lisa)
 - the Soundcloud API! (Tam)
-- regexes (Tam)
+- regexes (Tam, Lisa)
