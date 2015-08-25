@@ -3,3 +3,5 @@ Sometimes things need to be done on the server, such as rake tasks, updating gro
 1. `shelly console` logs you into the shelly production console, so that you can do stuff like `Group.find_each(&:save)`
 
 2. `shelly ssh` logs you onto the shelly server, so that you can do things like `rake do_awesome_stuff`
+
+3. `shelly login` logs you onto shelly. From there you can deploy the app by doing `git push shelly`
